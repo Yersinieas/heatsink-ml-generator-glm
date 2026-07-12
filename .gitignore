@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Outputs
+output/stl/*.stl
+output/results/*.joblib
+
+# Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/extensions.json

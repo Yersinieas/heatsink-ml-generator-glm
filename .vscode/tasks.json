@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install Dependencies",
+      "type": "shell",
+      "command": "pip install -r requirements.txt",
+      "group": "build"
+    },
+    {
+      "label": "Run Optimizer",
+      "type": "shell",
+      "command": "python src/main.py --mode optimize --iterations 50",
+      "group": "test"
+    },
+    {
+      "label": "Clean Outputs",
+      "type": "shell",
+      "command": "rm -rf output/stl/* output/results/*",
+      "group": "build"
+    }
+  ]
+}

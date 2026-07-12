@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Generate STL",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/main.py",
+      "args": ["--mode", "generate"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Train GLM",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/main.py",
+      "args": ["--mode", "train"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Closed-Loop Optimize",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/main.py",
+      "args": ["--mode", "optimize", "--iterations", "50"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
